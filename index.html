@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fahrschule Rau – Dein Führerschein mit Herz &amp; Gas</title>
-<meta name="description" content="Fahrschule Rau – Führerschein Klasse B, BE, B196, A, A1, A2 und AM. Persönlich, geduldig und mit Spaß zur bestandenen Prüfung.">
+<meta name="description" content="Fahrschule Rau in Kirchardt, Massenbachhausen, Sinsheim-Rohrbach und Sinsheim-Weiler – Führerschein Klasse B, BE, B196, A, A1, A2 und AM. Persönlich, geduldig und mit Spaß zur bestandenen Prüfung.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,700;1,800;1,900&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -172,6 +172,22 @@ input[type=range]{width:100%;accent-color:var(--yellow)}
 .member h4{font-weight:800;font-size:1.15rem;color:var(--navy)}
 .member span{color:var(--muted);font-size:.9rem}
 
+.instructor{display:grid;grid-template-columns:400px 1fr;gap:3rem;align-items:center;background:var(--sky);border-radius:30px;padding:2.5rem}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.instructor .avatar{margin:0;font-size:4.5rem;box-shadow:var(--shadow)}
+.instructor .avatar.a2{background:linear-gradient(135deg,var(--green),#5fd08a);transform:translateY(24px)}
+.instructor p{color:var(--muted);margin:1rem 0 1.6rem;max-width:560px}
+.instructor .cta{display:flex;gap:1rem;flex-wrap:wrap}
+.locations{padding-top:0}
+.loc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.loc{display:flex;flex-direction:column;text-decoration:none;background:#fff;border:2px solid #e3eef7;border-radius:var(--r);padding:1.8rem 1.5rem;transition:.2s}
+.loc:hover{transform:translateY(-6px) rotate(-1deg);border-color:var(--green);box-shadow:var(--shadow)}
+.loc .pin{font-size:2rem;margin-bottom:.6rem}
+.loc h3{font-size:1.8rem;color:var(--navy);hyphens:manual}
+.loc small{color:var(--muted);font-weight:700}
+.loc .go{margin-top:1.2rem;font-weight:800;color:var(--green)}
+@media (max-width:980px){.instructor{grid-template-columns:1fr;text-align:left}.duo{max-width:360px}.loc-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:620px){.loc-grid{grid-template-columns:1fr}}
 /* ===== Reviews CTA ===== */
 .reviews{background:linear-gradient(120deg,var(--green) 0%,#2bb35a 100%);color:#fff;text-align:center}
 .reviews h2{color:#fff}
@@ -247,7 +263,7 @@ footer .logo img{height:60px;margin-bottom:1rem}
 
 <div class="topbar">
   <div class="wrap">
-    <span class="hide-m">📍 Musterstraße 1, 12345 Musterstadt</span>
+    <span class="hide-m">📍 Kirchardt · Massenbachhausen · Sinsheim-Rohrbach · Sinsheim-Weiler</span>
     <span>📞 <a href="tel:+490000000000">0000 / 000 000</a> &nbsp;·&nbsp; ✉️ <a href="mailto:info@fahrschule-rau.de">info@fahrschule-rau.de</a></span>
   </div>
 </div>
@@ -262,7 +278,7 @@ footer .logo img{height:60px;margin-bottom:1rem}
         <li><a href="#ablauf">Ablauf</a></li>
         <li><a href="#preise">Preise</a></li>
         <li><a href="#theorie">Theorie</a></li>
-        <li><a href="#team">Team</a></li>
+        <li><a href="#standorte">Standorte</a></li>
         <li><a href="#kontakt" class="btn btn-y">Anmelden</a></li>
       </ul>
     </nav>
@@ -308,10 +324,10 @@ footer .logo img{height:60px;margin-bottom:1rem}
 <!-- STATS -->
 <section class="stats">
   <div class="wrap">
-    <div class="stat"><b data-count="25">0</b><span>Jahre Erfahrung</span></div>
-    <div class="stat"><b data-count="3000">0</b><span>glückliche Fahrschüler</span></div>
-    <div class="stat"><b data-count="94" data-suffix="%">0</b><span>Bestehensquote</span></div>
-    <div class="stat"><b data-count="7">0</b><span>Führerscheinklassen</span></div>
+    <div class="stat"><b data-count="4">0</b><span>Standorte im Kraichgau</span></div>
+    <div class="stat"><b data-count="5">0</b><span>Führerscheinklassen</span></div>
+    <div class="stat"><b data-count="2">0</b><span>erfahrene Fahrlehrer</span></div>
+    <div class="stat"><b data-count="100" data-suffix="%">0</b><span>persönlich</span></div>
   </div>
 </section>
 
@@ -351,7 +367,7 @@ footer .logo img{height:60px;margin-bottom:1rem}
 <section class="why">
   <div class="wrap">
     <div class="why-visual rv">
-      <span class="sticker s1">Seit Jahren für dich da</span>
+      <span class="sticker s1">4× im Kraichgau</span>
       <div class="big"><small>Fahrschule</small>RAU</div>
       <span class="sticker s2">⭐ Top bewertet</span>
     </div>
@@ -360,7 +376,7 @@ footer .logo img{height:60px;margin-bottom:1rem}
       <h2>Familiär statt <span class="g">Fließband</span></h2>
       <p style="color:var(--muted);margin-top:1rem">Bei uns bist du keine Nummer. Du kennst deinen Fahrlehrer, wir kennen dich, und gemeinsam finden wir den Weg, der zu dir passt.</p>
       <div class="features">
-        <div class="feat"><i>🤝</i><div><h4>Ein fester Fahrlehrer</h4><p>Von der ersten bis zur letzten Stunde dieselbe Bezugsperson. Das schafft Vertrauen.</p></div></div>
+        <div class="feat"><i>🤝</i><div><h4>Feste Fahrlehrer</h4><p>Matyas und Attila begleiten dich von der ersten bis zur letzten Stunde. Das schafft Vertrauen.</p></div></div>
         <div class="feat"><i>📱</i><div><h4>Digital lernen</h4><p>Theorie per App üben, Fahrstunden online einsehen. Alles da, wo du sowieso bist: am Handy.</p></div></div>
         <div class="feat"><i>⏱️</i><div><h4>Kompakt oder entspannt</h4><p>Ferien-Intensivkurs oder nebenbei zu Schule und Job: Du bestimmst das Tempo.</p></div></div>
         <div class="feat"><i>💶</i><div><h4>Faire, transparente Preise</h4><p>Keine versteckten Kosten. Auf Wunsch zahlst du bequem in Raten.</p></div></div>
@@ -416,15 +432,30 @@ footer .logo img{height:60px;margin-bottom:1rem}
 <!-- TEAM -->
 <section class="team" id="team" style="padding-top:0">
   <div class="wrap">
-    <div class="head rv">
-      <div><span class="kicker">Unser Team</span><h2>Die Menschen <span class="g">neben dir</span></h2></div>
-      <p>Ruhig, geduldig und mit dem richtigen Humor: So kennt man uns.</p>
+    <div class="instructor rv">
+      <div class="duo"><div class="avatar">MF</div><div class="avatar a2">AF</div></div>
+      <div>
+        <span class="kicker">Deine Fahrlehrer</span>
+        <h2>Matyas &amp; Attila <span class="g">Fodor</span></h2>
+        <p>Bei der Fahrschule Rau lernst du bei Matyas und Attila Fodor: zwei feste Ansprechpartner, von der Anmeldung bis zur bestandenen Prüfung. Ruf einfach an oder schreib per WhatsApp, wir finden einen Termin, der zu dir passt.</p>
+        <div class="cta"><a href="tel:+490000000000" class="btn btn-g">📞 Anrufen</a><a href="#standorte" class="btn btn-y">Unsere Standorte</a></div>
+      </div>
     </div>
-    <div class="grid">
-      <div class="member rv"><div class="avatar">R</div><h4>Herr Rau</h4><span>Inhaber &amp; Fahrlehrer</span></div>
-      <div class="member rv"><div class="avatar">FL</div><h4>Name Fahrlehrer/in</h4><span>Klasse B · BE</span></div>
-      <div class="member rv"><div class="avatar">FL</div><h4>Name Fahrlehrer/in</h4><span>Klasse A · B196</span></div>
-      <div class="member rv"><div class="avatar">B</div><h4>Name Büro</h4><span>Anmeldung &amp; Beratung</span></div>
+  </div>
+</section>
+
+<!-- LOCATIONS -->
+<section class="locations" id="standorte">
+  <div class="wrap">
+    <div class="head rv">
+      <div><span class="kicker">Standorte</span><h2>4× in deiner <span class="g">Nähe</span></h2></div>
+      <p>Theorie und Fahrstunden direkt bei dir um die Ecke: in Kirchardt, Massenbachhausen, Sinsheim-Rohrbach und Sinsheim-Weiler.</p>
+    </div>
+    <div class="loc-grid">
+      <a class="loc rv" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Fahrschule+Rau+Kirchardt"><span class="pin">📍</span><h3>Kirchardt</h3><small>Landkreis Heilbronn</small><span class="go">Route planen ➜</span></a>
+      <a class="loc rv" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Fahrschule+Rau+Massenbachhausen"><span class="pin">📍</span><h3>Massenbach&shy;hausen</h3><small>Landkreis Heilbronn</small><span class="go">Route planen ➜</span></a>
+      <a class="loc rv" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Fahrschule+Rau+Sinsheim-Rohrbach"><span class="pin">📍</span><h3>Sinsheim-Rohrbach</h3><small>Rhein-Neckar-Kreis</small><span class="go">Route planen ➜</span></a>
+      <a class="loc rv" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Fahrschule+Rau+Sinsheim-Weiler"><span class="pin">📍</span><h3>Sinsheim-Weiler</h3><small>Rhein-Neckar-Kreis</small><span class="go">Route planen ➜</span></a>
     </div>
   </div>
 </section>
@@ -457,8 +488,9 @@ footer .logo img{height:60px;margin-bottom:1rem}
 <section class="contact" id="kontakt">
   <div class="wrap">
     <div class="info-card rv">
-      <h3>Komm vorbei!</h3>
-      <div class="it"><i>📍</i><div><b>Fahrschule Rau</b><br>Musterstraße 1<br>12345 Musterstadt</div></div>
+      <h3>Sprich uns an!</h3>
+      <div class="it"><i>👤</i><div><b>Matyas &amp; Attila Fodor</b><br>Fahrschule Rau</div></div>
+      <div class="it"><i>📍</i><div>Kirchardt · Massenbachhausen<br>Sinsheim-Rohrbach · Sinsheim-Weiler</div></div>
       <div class="it"><i>📞</i><div><a href="tel:+490000000000">0000 / 000 000</a></div></div>
       <div class="it"><i>✉️</i><div><a href="mailto:info@fahrschule-rau.de">info@fahrschule-rau.de</a></div></div>
       <div class="it"><i>🕑</i><div>Büro: Mo – Do 16:00 – 18:00 Uhr<br>und nach Vereinbarung</div></div>
